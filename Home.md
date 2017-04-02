@@ -1,14 +1,16 @@
-<b>flexCALCULATOR v0.2 BETA</b>
+<b>flexCALCULATOR v0.3 BETA</b>
 
-Funkcje:
+Lately i've been thinking about starting some interesting project for me to learn even more while having fun at the same time and here we go :)
 
-1. Obliczanie delty
-2. Obliczanie Silni
-3. Obliczanie kosztów podróży 
-4. Zmiana języka(polski oraz angielski ale nie jest ona jeszcze dokończona)
+Functions:
 
-<img src="https://i.gyazo.com/a22921a9a991431ddf8a3ab766652943.png">
-<img src="https://i.gyazo.com/a763a62b2f67d68954949b923c328f85.png">
-<img src="https://i.gyazo.com/a95730fc72f216697eacc3497ee91dfb.png">
+1. Delta
+2. Strong Lane
+3. Combustion
+4. Language change(english and polish <b>[polish by default]</b>)
+
+<img src="https://i.gyazo.com/80c96718d6112f2010b0deee426ac4de.png">
+<img src="https://i.gyazo.com/dec9b483c25aae77bbfd90051b032875.png">
+<img src="https://i.gyazo.com/59b9efd1e792fccaffa5ede6c4a30a43.png">
 
 
